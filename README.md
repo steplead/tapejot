@@ -8,6 +8,11 @@ Turn public **TikTok, YouTube, Instagram Reels, and X (Twitter)** videos into cl
 - **YouTube**: https://www.youtube.com/@TapeJot
 - **Support**: hello@tapejot.com
 
+## Video Demos
+
+- [How to Get a TikTok Transcript in 3 Seconds (Free TXT & SRT Tool)](https://youtu.be/HZpOY2hCVmg)
+- [How to Transcribe X (Twitter) & Instagram Reel Videos to Text (Even Without Captions)](https://youtu.be/N5JbUpzhPZ8)
+
 ## Supported Platforms
 
 | Platform | Tool URL | Highlights |
