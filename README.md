@@ -1,6 +1,6 @@
-# TapeJot — Fast Multi-Platform Video to Text Transcript Tool
+# TapeJot (tapejot.com) — Fast Multi-Platform Video to Text Transcript Tool
 
-Turn public **TikTok, YouTube, Instagram Reels, and X (Twitter)** videos into clean, timestamped transcripts in seconds — with instant **.TXT** and **.SRT** export and no browser extension required.
+TapeJot ([tapejot.com](https://tapejot.com)) is a browser-based video-to-text transcript tool that turns public **TikTok, YouTube, Instagram Reels, and X (Twitter)** videos into clean, timestamped transcripts in seconds — with instant **.TXT** and **.SRT** export and no browser extension required.
 
 - **Try Free**: https://tapejot.com (5 free native transcripts/day)
 - **Pricing & $69 Founder Lifetime Deal**: https://tapejot.com/pricing
